@@ -51,7 +51,7 @@
     "license-checker": "25.0.1",
     "minimist": "^1.2.6",
     "nodemon": "2.0.14",
-    "npm-check-updates": "11.8.5",
+    "npm-check-updates": "23.1.0",
     "prettier": "^2.4.1",
     "rollup": "2.58.3",
     "rollup-plugin-copy": "^3.4.0",
